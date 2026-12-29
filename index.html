@@ -9,8 +9,8 @@
 </head>
 <body class="bg-light">
 
-    
-    <nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow-sm">
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow-sm sticky-top">
         <div class="container">
             <a class="navbar-brand fw-bold" href="#">DFK20013 Web</a>
             
@@ -37,7 +37,7 @@
         </div>
     </nav>
 
-    
+    <!-- Hero -->
     <header class="bg-primary text-white py-5 mb-5">
         <div class="container py-5 text-center">
             <h1 class="display-4 fw-bold">Selamat Datang ke Laman Web Kami</h1>
@@ -48,67 +48,185 @@
         </div>
     </header>
 
-   
-    <section id="perkhidmatan" class="container my-5">
+    <!-- Perkhidmatan -->
+    <section id="perkhidmatan" class="container my-5 pt-3">
         <div class="text-center mb-4">
             <h2 class="fw-bold">Perkhidmatan Kami</h2>
             <p class="text-muted">Pilih modul dan perkhidmatan terbaik untuk keperluan reka bentuk web anda.</p>
         </div>
 
-        
         <div class="row g-4">
-            
             <div class="col-12 col-md-4">
                 <div class="card h-100 shadow-sm border-0">
-                    <div class="card-body">
-                        <span class="badge bg-primary mb-2">Perkhidmatan 1</span>
+                    <div class="card-body d-flex flex-column">
+                        <span class="badge bg-primary mb-2 align-self-start">Perkhidmatan 1</span>
                         <h5 class="card-title fw-bold">Reka Bentuk HTML5 &amp; CSS3</h5>
                         <p class="card-text text-muted">
                             Membina struktur semantik dokumen dan menggayakannya dengan piawaian Box Model terkini untuk semua jenis skrin.
                         </p>
-                        <a href="#" class="btn btn-outline-primary btn-sm">Ketahui Lebih Lanjut</a>
+                        <button type="button" class="btn btn-outline-primary btn-sm mt-auto align-self-start" data-bs-toggle="modal" data-bs-target="#modalHtmlCss">
+                            Ketahui Lebih Lanjut
+                        </button>
                     </div>
                 </div>
             </div>
 
-            
             <div class="col-12 col-md-4">
                 <div class="card h-100 shadow-sm border-0">
-                    <div class="card-body">
-                        <span class="badge bg-success mb-2">Perkhidmatan 2</span>
+                    <div class="card-body d-flex flex-column">
+                        <span class="badge bg-success mb-2 align-self-start">Perkhidmatan 2</span>
                         <h5 class="card-title fw-bold">Bootstrap 5 RWD</h5>
                         <p class="card-text text-muted">
                             Menguasai sistem grid 12 lajur, breakpoint responsif, dan komponen UI siap bina seperti navbar, kad, dan butang.
                         </p>
-                        <a href="#" class="btn btn-outline-success btn-sm">Ketahui Lebih Lanjut</a>
+                        <button type="button" class="btn btn-outline-success btn-sm mt-auto align-self-start" data-bs-toggle="modal" data-bs-target="#modalBootstrap">
+                            Ketahui Lebih Lanjut
+                        </button>
                     </div>
                 </div>
             </div>
 
-            
             <div class="col-12 col-md-4">
                 <div class="card h-100 shadow-sm border-0">
-                    <div class="card-body">
-                        <span class="badge bg-warning text-dark mb-2">Perkhidmatan 3</span>
+                    <div class="card-body d-flex flex-column">
+                        <span class="badge bg-warning text-dark mb-2 align-self-start">Perkhidmatan 3</span>
                         <h5 class="card-title fw-bold">JavaScript &amp; DOM</h5>
                         <p class="card-text text-muted">
                             Menambah logik interaktiviti, tetingkap modal pop-up, dan validasi borang interaktif pada laman web anda.
                         </p>
-                        <a href="#" class="btn btn-outline-warning btn-sm text-dark">Ketahui Lebih Lanjut</a>
+                        <button type="button" class="btn btn-outline-warning btn-sm text-dark mt-auto align-self-start" data-bs-toggle="modal" data-bs-target="#modalJsDom">
+                            Ketahui Lebih Lanjut
+                        </button>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-   
+    <!-- Tentang Kami -->
+    <section id="tentang" class="bg-white border-top border-bottom py-5 my-5">
+        <div class="container py-3">
+            <div class="row align-items-center g-4">
+                <div class="col-12 col-lg-7">
+                    <span class="badge bg-secondary mb-2">Tentang Kami</span>
+                    <h2 class="fw-bold">Makmal Amali DFK20013 Web Design Technology</h2>
+                    <p class="text-muted mb-3">
+                        Halaman ini dibangunkan sebagai latihan formatif MK04 untuk mengukuhkan pemahaman susun atur responsif, navigasi anchor, dan komponen antara muka moden menggunakan Bootstrap 5.
+                    </p>
+                    <ul class="list-unstyled text-muted mb-0">
+                        <li>&#10003; Struktur HTML5 semantik dan aksesibiliti asas</li>
+                        <li>&#10003; Sistem grid 12 lajur tanpa limpahan mendatar</li>
+                        <li>&#10003; Navigasi dalam halaman yang lengkap dan teruji</li>
+                    </ul>
+                </div>
+                <div class="col-12 col-lg-5">
+                    <div class="row g-3 text-center">
+                        <div class="col-6">
+                            <div class="p-3 bg-light rounded-3 border">
+                                <div class="fs-3 fw-bold text-primary">12</div>
+                                <small class="text-muted">Lajur Grid</small>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="p-3 bg-light rounded-3 border">
+                                <div class="fs-3 fw-bold text-success">5.3</div>
+                                <small class="text-muted">Versi Bootstrap</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hubungi -->
+    <section id="hubungi" class="container my-5 pt-2">
+        <div class="row justify-content-center">
+            <div class="col-12 col-lg-8">
+                <div class="card shadow-sm border-0">
+                    <div class="card-body p-4 p-md-5">
+                        <div class="text-center mb-4">
+                            <h2 class="fw-bold">Hubungi Kami</h2>
+                            <p class="text-muted mb-0">Ada pertanyaan berkaitan amali atau modul? Hantar mesej ringkas di bawah.</p>
+                        </div>
+                        <form onsubmit="event.preventDefault(); document.getElementById('statusHantar').classList.remove('d-none');">
+                            <div class="row g-3">
+                                <div class="col-12 col-md-6">
+                                    <label for="nama" class="form-label">Nama</label>
+                                    <input type="text" class="form-control" id="nama" required placeholder="Nama anda">
+                                </div>
+                                <div class="col-12 col-md-6">
+                                    <label for="emel" class="form-label">E-mel</label>
+                                    <input type="email" class="form-control" id="emel" required placeholder="nama@contoh.edu.my">
+                                </div>
+                                <div class="col-12">
+                                    <label for="mesej" class="form-label">Mesej</label>
+                                    <textarea class="form-control" id="mesej" rows="3" required placeholder="Tulis mesej anda..."></textarea>
+                                </div>
+                                <div class="col-12 d-grid">
+                                    <button type="submit" class="btn btn-primary">Hantar Mesej</button>
+                                </div>
+                            </div>
+                            <div id="statusHantar" class="alert alert-success mt-3 mb-0 d-none" role="alert">
+                                Mesej berjaya direkodkan untuk tujuan ujian amali.
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modals untuk Butang Kad -->
+    <div class="modal fade" id="modalHtmlCss" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title fw-bold">HTML5 &amp; CSS3</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Tutup"></button>
+                </div>
+                <div class="modal-body text-muted">
+                    Fokus kepada elemen semantik (<code>&lt;header&gt;</code>, <code>&lt;nav&gt;</code>, <code>&lt;section&gt;</code>, <code>&lt;footer&gt;</code>), Flexbox, dan kawalan jarak menggunakan utiliti.
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="modalBootstrap" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title fw-bold">Bootstrap 5 RWD</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Tutup"></button>
+                </div>
+                <div class="modal-body text-muted">
+                    Menggunakan <code>.container</code>, <code>.row</code>, <code>.col-md-4</code>, navbar collapse, serta komponen kad dan modal siap guna.
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="modalJsDom" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title fw-bold">JavaScript &amp; DOM</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Tutup"></button>
+                </div>
+                <div class="modal-body text-muted">
+                    Mengendalikan peristiwa klik, paparan status borang, dan interaksi modal tanpa memuat semula keseluruhan halaman.
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
     <footer class="bg-dark text-white text-center py-3 mt-5">
         <div class="container">
             <small>&copy; 2026 DFK20013 Web Design Technology - Amali MK04</small>
         </div>
     </footer>
 
-   
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
